@@ -1,4 +1,4 @@
-#SecureAPI – Node.js REST API with JWT Authentication and Secure CRUD Operations.
+# SecureAPI – Node.js REST API with JWT Authentication and Secure CRUD Operations.
 
 ## Description
 This project is a **secure RESTful API** designed to manage users and products, emphasizing **information security best practices**. It includes user authentication with **JWT (JSON Web Tokens)**, password hashing, protected routes, and CRUD operations for products. The system is built using **Node.js**, **Express.js**, and **MySQL**, with a focus on secure coding, database management, and API security.
